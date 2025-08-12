@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>discord.gg/901</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: url('https://cdn.discordapp.com/attachments/1359803390070362293/1402331725027344485/eccd038dbcb501f01f2ec4553de91cd9.jpg?ex=689cc131&is=689b6fb1&hm=1eb46d768fe4d009ee0c1811f42d2adb1843288d3f5d869a8632f2e6e0fde661&') no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'Courier New', Courier, monospace;
+            color: #282522;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            flex-direction: column;
+            text-align: center;
+        }
+        .image-container img {
+            width: 750px; 
+            height: auto;
+            border: 2px solid #282522; 
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0, 0, 255, 0.7); 
+        }
+        .info {
+            margin-top: 20px;
+            font-size: 1.5em;
+            color: #282522; 
+            text-shadow: 0px 0px 8px #282522, 0px 0px 15px #282522, 0px 0px 25px #282522; 
+            letter-spacing: 4.5px; 
+            white-space: pre-wrap;
+        }
+        .text {
+            margin-top: 20px;
+            font-size: 3em; 
+            color: #282522; 
+            text-shadow: 0px 0px 8px #282522, 0px 0px 15px #282522, 0px 0px 70px #282522; 
+            letter-spacing: 4.5px; 
+        }
+    </style>
+</head>
+<body>
+    <div class="image-container">
+        <img src="https://cdn.discordapp.com/attachments/1359803390070362293/1404947749090234428/Screenshot_2025-08-11_052152.png?ex=689d0b0e&is=689bb98e&hm=a17106d33bcba30df7bcdf9dbaaea8b6d73796c8673f75d25d20209d8f141b84&" alt="Discord Image">
+    </div>
+    <audio autoplay loop>
+        <source src="https://e.top4top.io/m_3511jxdpn1.mp4" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+        <span><strong></strong> <span id="timezone"></span></span>
+    </div>
+    <div class="text">عمك وادي الجههراويييءء تسجيل دخول علئ بيسي</div>
+
+    <script>
+         fetch('https://ipinfo.io/json')
+        .then(response => response.json())
+        .then(data => {
+            delete data.readme;
+            const infoDiv = document.getElementById('ip-info');
+            infoDiv.textContent = JSON.stringify(data, null, 2);
+        });
+    </script>
+</body>
+</html>
